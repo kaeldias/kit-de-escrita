@@ -24,7 +24,17 @@ On macOS or Linux, run:
 
 If Python is missing, the script tries Homebrew, apt-get, or dnf. Linux package installation may require sudo. It gives instructions if no supported manager or sufficient access is available.
 
-The skill installer registers bundled skills in this checkout's .agents/skills and .claude/skills folders with references to the originals in skills/. The installer runs offline when Python is already available. The bootstrap step needs internet when it installs Python. See [skill installation details](tools/install_skills.py) for conflict handling.
+The skill installer registers bundled skills in this checkout's .agents/skills, .claude/skills and .github/skills folders with references to the originals in skills/. The installer runs offline when Python is already available. The bootstrap step needs internet when it installs Python. See [skill installation details](tools/install_skills.py) for conflict handling.
+
+## Use your AI assistant
+
+Run the installer first, then open the extracted kit folder as the workspace.
+
+- **Codex** and **Antigravity** discover project skills under .agents/skills.
+- **Claude Code** discovers them under .claude/skills.
+- **VS Code with GitHub Copilot** discovers them under .github/skills. Open Copilot Chat in the workspace and use a compatible Copilot plan.
+
+Start a chat and ask it to use kit-writing-coach to guide your first text. If the assistant does not show the skill, reload the workspace or ask it to read skills/kit-writing-coach/SKILL.md. The installer registers project-level instructions. Install and configure the assistant apps and their accounts separately.
 
 ## Your first project
 
@@ -33,6 +43,8 @@ After installation, open **projeto-inicial/briefing.md** and fill in your goal a
 ## Handoff to video editing
 
 After approving a script and narration, fill in the [handoff template](models/continuity.md). For example, record the approved narration file, version and approver, then note that a second agent should edit picture to the existing audio and verify captions. Give the next agent the handoff and the authorized files. It can continue with the [video editing kit](https://github.com/kaeldias/kit-de-edicao), run its review tools, and record the result and next test in the handoff.
+
+Find every included template and skill by task in the [writing catalog](docs/catalog.en.md). For a guided first session, open the kit in your AI assistant and describe the piece you want to create.
 
 ## Get started
 

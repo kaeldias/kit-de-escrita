@@ -24,7 +24,17 @@ No macOS ou Linux, execute:
 
 Quando falta Python, o script tenta instalar via Homebrew, apt-get ou dnf. No Linux, o gerenciador pode solicitar sudo. Se não houver gerenciador ou permissão, o script informa como prosseguir.
 
-O instalador registra as skills incluídas nas pastas .agents/skills e .claude/skills deste repositório, com referências aos originais em skills/. Se o Python já estiver disponível, a instalação funciona sem internet. A instalação do Python precisa de internet. Veja o tratamento de arquivos existentes no [instalador](tools/install_skills.py).
+O instalador registra as skills incluídas nas pastas .agents/skills, .claude/skills e .github/skills deste repositório, com referências aos originais em skills/. Se o Python já estiver disponível, a instalação funciona sem internet. A instalação do Python precisa de internet. Veja o tratamento de arquivos existentes no [instalador](tools/install_skills.py).
+
+## Use seu assistente de IA
+
+Execute o instalador e abra a pasta extraída do kit como área de trabalho.
+
+- **Codex** e **Antigravity** encontram as skills do projeto em .agents/skills.
+- **Claude Code** encontra as skills em .claude/skills.
+- **VS Code com GitHub Copilot** encontra as skills em .github/skills. Abra o Copilot Chat na pasta e use um plano compatível.
+
+Inicie uma conversa e peça para usar kit-writing-coach para orientar seu primeiro texto. Se o assistente não mostrar a skill, recarregue a pasta ou peça para ler skills/kit-writing-coach/SKILL.md. O instalador registra as instruções no projeto. A instalação dos aplicativos e a configuração das contas são etapas próprias de cada serviço.
 
 ## Seu primeiro projeto
 
@@ -33,6 +43,8 @@ Após a instalação, abra **projeto-inicial/briefing.md** e preencha o objetivo
 ## Continuidade da escrita para a edição
 
 Depois de aprovar o roteiro e a narração, preencha o [modelo de continuidade](modelos/continuidade.md). Por exemplo, registre o arquivo da narração, a versão e quem aprovou. Anote que outra IA deve editar a imagem sobre o áudio existente e conferir as legendas. Entregue à próxima IA o registro e os arquivos autorizados. Ela poderá usar o [kit de edição](https://github.com/kaeldias/kit-de-edicao), executar a revisão e anotar o resultado e o próximo teste.
+
+Encontre modelos e skills por tarefa no [catálogo de escrita](docs/catalogo.pt-BR.md). Para começar com orientação, abra o kit na sua IA e conte o que deseja criar.
 
 ## Comece aqui
 

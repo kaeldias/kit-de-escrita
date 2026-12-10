@@ -22,12 +22,12 @@ jobs:
       - name: Install on macOS and Linux
         if: runner.os != 'Windows'
         run: sh install.sh
-      - name: Check both agent registrations
+      - name: Check agent registrations
         shell: python
         run: |
           from pathlib import Path
           skills = ["humanizer","obsidian-markdown","kit-writing-coach"]
-          for folder in [".agents", ".claude"]:
+          for folder in [".agents", ".claude", ".github"]:
               for name in skills:
                   entry = Path(folder, "skills", name, "SKILL.md")
                   assert entry.is_file(), entry
