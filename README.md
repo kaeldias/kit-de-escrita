@@ -2,6 +2,12 @@
 
 [Download ZIP](https://github.com/kaeldias/kit-de-escrita/archive/refs/heads/main.zip) · [Installation checks](https://github.com/kaeldias/kit-de-escrita/actions/workflows/install.yml) · [AI handoff](AGENTS.md)
 
+## A script by Sael · O Soldado Desarmado
+
+> Tá vendo aquele cara quase levando uma bota na cara? É, esse sou eu. Meu nome é Desmond Doss.
+
+In English: “See that guy about to get a boot in the face? Yeah, that’s me. My name is Desmond Doss.” Sael Dias opens Part 1 with a dramatized line. “That guy” puts us in the barracks watching someone else. “That’s me” changes who is telling the story. His name comes last, once we want to know what happened to him. [Watch the opening cut](https://github.com/kaeldias/kit-de-edicao/blob/main/exemplos/soldado-desarmado/abertura.gif).
+
 First time here? Extract the ZIP, open a terminal in the extracted folder, and run the installer below for your operating system.
 
 **Prefer to install from chat?** Extract the ZIP, open the entire folder in your assistant and paste: “Read this folder’s README.md, run the installer for my operating system, then guide me through my first exercise.” If the app asks for terminal access, review the command it displays.
