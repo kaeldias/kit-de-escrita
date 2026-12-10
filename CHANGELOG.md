@@ -8,6 +8,10 @@ Changes visible to people using the kit. The format follows [Keep a Changelog](h
 
 ### Adicionado / Added
 
+- `tools/diagnostico.py` confere Python, skills, projeto inicial e a ferramenta de duração, diz como resolver o que falta e gera um resumo para issues. / `tools/diagnostico.py` checks Python, skills, the starter project and the duration tool, explains how to fix what is missing and prints a summary for issues.
+- Testes automáticos em `tests/` para estimar_duracao e quebrar_roteiro, rodados no CI. / Unit tests in `tests/` for estimar_duracao and quebrar_roteiro, run in CI.
+- Seção de problemas comuns nos READMEs. / Troubleshooting section in the READMEs.
+- `CITATION.cff` para citar o kit em trabalhos acadêmicos. / `CITATION.cff` for citing the kit in academic work.
 - READMEs em português e inglês reorganizados: selos, sumário, início em três passos, tabela de modelos, tabela de skills e seção de ferramentas com saída esperada. / Portuguese and English READMEs reorganized: badges, contents, three-step start, templates table, skills table and a tools section with expected output.
 - Roteiros de exemplo para `quebrar_roteiro.py`: `exemplos/roteiro.txt` e `examples/script.txt`. / Sample scripts for `quebrar_roteiro.py`: `exemplos/roteiro.txt` and `examples/script.txt`.
 - `CONTRIBUTING.md`, modelos de issue e de pull request. / `CONTRIBUTING.md`, issue and pull request templates.
@@ -16,6 +20,7 @@ Changes visible to people using the kit. The format follows [Keep a Changelog](h
 
 ### Corrigido / Fixed
 
+- A lista de planos de `quebrar_roteiro.py` marca com reticências a ação resumida em seis palavras. / The shot list from `quebrar_roteiro.py` marks actions shortened to six words with an ellipsis.
 - `tools/start_project.py --help` mostra a ajuda em vez de criar a pasta `projeto-inicial`. / `tools/start_project.py --help` shows help instead of creating the `projeto-inicial` folder.
 
 ## 2026-12-10

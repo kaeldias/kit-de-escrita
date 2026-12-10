@@ -12,6 +12,10 @@ def positivo(valor):
     return numero
 
 
+def contar_palavras(texto):
+    return len(re.findall(r"\b\w+(?:['’-]\w+)*\b", texto, flags=re.UNICODE))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("arquivo", type=Path, help="arquivo de texto UTF-8")
@@ -21,7 +25,7 @@ def main():
         texto = args.arquivo.read_text(encoding="utf-8-sig")
     except (OSError, UnicodeError) as erro:
         parser.error(f"não foi possível ler o arquivo: {erro}")
-    palavras = len(re.findall(r"\b\w+(?:['’-]\w+)*\b", texto, flags=re.UNICODE))
+    palavras = contar_palavras(texto)
     segundos = round(palavras / args.palavras_por_minuto * 60)
     minutos, segundos = divmod(segundos, 60)
     print(f"Palavras: {palavras}")

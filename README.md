@@ -23,6 +23,7 @@ The Markdown templates open in any plain-text editor. The installer and tools wo
 - [Your first project](#your-first-project)
 - [Handoff to video editing](#handoff-to-video-editing)
 - [Working with AI and notes](#working-with-ai-and-notes)
+- [Troubleshooting](#troubleshooting)
 - [Contributing](#contributing)
 - [Privacy, publishing and license](#privacy-publishing-and-license)
 
@@ -154,6 +155,22 @@ After approving a script and narration, fill in the [handoff template](models/co
 The templates can be filled in by you or by an agent. Share only authorized material, provide style references you are allowed to use, and check facts, quotations and the final result. The included [Humanizer skill](skills/humanizer/SKILL.md) helps review generic phrasing while preserving meaning. Review facts, quotations, and the final text yourself.
 
 You can open this folder as an [Obsidian](https://obsidian.md/) vault if you prefer linked notes. Ordinary Markdown editors work too. For promotion, adapt the caption and briefing templates to the audience and make claims that evidence supports.
+
+## Troubleshooting
+
+Start with the readiness check. It changes nothing and tells you what is missing and how to fix it:
+
+```bash
+python tools/diagnostico.py
+```
+
+- Windows cannot find Python right after installation: close and reopen PowerShell, then run the installer again.
+- The skill does not show up in your assistant: reload the folder or start a new chat and ask it to read `AGENTS.md` and `skills/kit-writing-coach/SKILL.md`.
+- `quebrar_roteiro.py` says it found no scenes: each scene must start with INT. or EXT., as in [examples/script.txt](examples/script.txt).
+- A tool refused the output path: tools never overwrite files. Pick a name that does not exist yet.
+- The estimated duration does not match your recording: record a passage, compare, and adjust `--palavras-por-minuto`.
+
+If the problem persists, [open an issue](https://github.com/kaeldias/kit-de-escrita/issues/new/choose) with the command, the error message and the summary at the end of the readiness check.
 
 ## Contributing
 

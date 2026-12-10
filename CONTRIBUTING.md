@@ -23,6 +23,8 @@ A partir da pasta do kit:
 ```bash
 sh install.sh                                                # macOS ou Linux
 python3 tools/check_links.py                                 # links dos arquivos Markdown
+python3 -m unittest discover -s tests                      # testes rápidos das ferramentas
+python3 tools/diagnostico.py                                 # confere se o kit está pronto
 python3 ferramentas/quebrar_roteiro.py exemplos/roteiro.txt --formato md
 ```
 
@@ -33,6 +35,7 @@ No Windows, use `powershell -ExecutionPolicy Bypass -File .\install.ps1` e `pyth
 - Use apenas exemplos fictícios ou material que você tem direito de publicar. Não envie projetos reais, gravações, senhas ou tokens.
 - Cada modelo existe em `modelos/` (português) e em `models/` (inglês). Ao criar ou mudar um, faça o mesmo no outro e atualize as tabelas dos READMEs e os catálogos em `docs/`.
 - Nomes de scripts, opções e mensagens das ferramentas ficam em português.
+- Ao mudar uma ferramenta, acrescente ou ajuste um teste em `tests/`.
 - Em exemplos com citação bíblica, indique a tradução usada e respeite seus direitos de uso, como pede o modelo de contexto bíblico.
 - Registre mudanças visíveis para quem usa o kit em [CHANGELOG.md](CHANGELOG.md).
 - Ao enviar uma contribuição, você concorda em licenciá-la nos mesmos termos do kit: MIT para código e CC BY 4.0 para textos e modelos. Veja [LICENSE.md](LICENSE.md).
@@ -58,6 +61,8 @@ From the kit folder:
 ```bash
 sh install.sh                                                # macOS or Linux
 python3 tools/check_links.py                                 # links in Markdown files
+python3 -m unittest discover -s tests                      # quick tool tests
+python3 tools/diagnostico.py                                 # checks the kit is ready
 python3 ferramentas/quebrar_roteiro.py examples/script.txt --formato md
 ```
 
@@ -68,6 +73,7 @@ On Windows, use `powershell -ExecutionPolicy Bypass -File .\install.ps1` and `py
 - Use only fictional examples or material you have the right to publish. Do not commit real projects, recordings, passwords or tokens.
 - Every template exists in `modelos/` (Portuguese) and `models/` (English). When you add or change one, do the same in the other and update the README tables and the catalogs in `docs/`.
 - Tool script names, options and messages stay in Portuguese.
+- When you change a tool, add or update a test in `tests/`.
 - In examples with Bible quotations, name the translation used and respect its terms of use, as the biblical context template asks.
 - Record user-visible changes in [CHANGELOG.md](CHANGELOG.md).
 - By contributing, you agree to license your work under the kit's terms: MIT for code and CC BY 4.0 for texts and templates. See [LICENSE.md](LICENSE.md).

@@ -32,3 +32,9 @@ body:
     id: esperado
     attributes:
       label: O que você esperava / What you expected
+  - type: textarea
+    id: diagnostico
+    attributes:
+      label: Resultado do diagnóstico / Readiness check output
+      description: Cole o que `python tools/diagnostico.py` mostrou / Paste what `python tools/diagnostico.py` printed
+      render: text

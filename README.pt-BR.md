@@ -23,6 +23,7 @@ Os modelos Markdown abrem em qualquer editor de texto. O instalador e as ferrame
 - [Seu primeiro projeto](#seu-primeiro-projeto)
 - [Continuidade da escrita para a edição](#continuidade-da-escrita-para-a-edição)
 - [Uso com agentes de IA](#uso-com-agentes-de-ia)
+- [Problemas comuns](#problemas-comuns)
 - [Contribuir](#contribuir)
 - [Privacidade, publicação e licença](#privacidade-publicação-e-licença)
 
@@ -154,6 +155,22 @@ Depois de aprovar o roteiro e a narração, preencha o [modelo de continuidade](
 Os modelos podem ser preenchidos por você ou por um agente. Compartilhe somente material autorizado. Apresente referências de estilo que possam ser usadas e verifique fatos, citações e resultado final. A skill opcional [humanizer](skills/humanizer/SKILL.md) ajuda a revisar padrões de escrita; ela contém instruções em inglês e mantém a licença e a atribuição de seu autor em [LICENSE](skills/humanizer/LICENSE).
 
 O [Obsidian](https://obsidian.md/) pode abrir a pasta como cofre de notas. Sua sintaxe especial é opcional. Para divulgação de um projeto, adapte o texto ao público com técnicas de copywriting, preservando a voz do autor e evitando promessas sem evidência.
+
+## Problemas comuns
+
+Comece pelo diagnóstico. Ele não altera nada e diz o que falta e como resolver:
+
+```bash
+python tools/diagnostico.py
+```
+
+- O Windows não encontra o Python logo depois da instalação: feche e abra o PowerShell e rode o instalador de novo.
+- A skill não aparece no assistente: recarregue a pasta ou abra um novo chat e peça para ler `AGENTS.md` e `skills/kit-writing-coach/SKILL.md`.
+- `quebrar_roteiro.py` diz que não encontrou cenas: cada cena precisa começar com INT. ou EXT., como em [exemplos/roteiro.txt](exemplos/roteiro.txt).
+- A ferramenta recusou a saída: ela não sobrescreve arquivos. Escolha um nome que ainda não exista.
+- A duração estimada não bate com a gravação: grave um trecho, compare e ajuste `--palavras-por-minuto`.
+
+Se o problema continuar, [abra uma issue](https://github.com/kaeldias/kit-de-escrita/issues/new/choose) com o comando, a mensagem de erro e o resumo final do diagnóstico.
 
 ## Contribuir
 
