@@ -1,8 +1,36 @@
 # Writing Kit
 
+[Download ZIP](https://github.com/kaeldias/kit-de-escrita/archive/refs/heads/main.zip) · [Installation checks](https://github.com/kaeldias/kit-de-escrita/actions/workflows/install.yml) · [AI handoff](AGENTS.md)
+
+First time here? Extract the ZIP, open a terminal in the extracted folder, and run the installer below for your operating system.
+
 [Português brasileiro](README.pt-BR.md)
 
 Writing templates for audiovisual scripts, short-form captions, research, biblical context, and editorial review. Use them in any text editor, on your own or with an AI assistant.
+
+## Install on Windows, macOS or Linux
+
+On Windows, from this repository folder run:
+
+    powershell -ExecutionPolicy Bypass -File .\install.ps1
+
+The installer finds Python 3.10 or newer, or attempts a per-user Python 3.12 install through winget. It then runs the bundled skill installer and checks the spoken-duration example. The installer does not require administrator privileges when per-user Python installation is available. If Python was installed during this run and cannot be found, reopen PowerShell and retry.
+
+On macOS or Linux, run:
+
+    sh install.sh
+
+If Python is missing, the script tries Homebrew, apt-get, or dnf. Linux package installation may require sudo. It gives instructions if no supported manager or sufficient access is available.
+
+The skill installer registers bundled skills in this checkout's .agents/skills and .claude/skills folders with references to the originals in skills/. The installer runs offline when Python is already available. The bootstrap step needs internet when it installs Python. See [skill installation details](tools/install_skills.py) for conflict handling.
+
+## Your first project
+
+After installation, open **projeto-inicial/briefing.md** and fill in your goal and audience. Write the first version in **rascunho.md** and use **CONTINUAR.md** to record approvals and the next step for another agent. These files contain prompts in Portuguese and English. They are ignored by Git, and re-running the installer preserves existing work.
+
+## Handoff to video editing
+
+After approving a script and narration, fill in the [handoff template](models/continuity.md). For example, record the approved narration file, version and approver, then note that a second agent should edit picture to the existing audio and verify captions. Give the next agent the handoff and the authorized files. It can continue with the [video editing kit](https://github.com/kaeldias/kit-de-edicao), run its review tools, and record the result and next test in the handoff.
 
 ## Get started
 
@@ -31,26 +59,8 @@ You can open this folder as an [Obsidian](https://obsidian.md/) vault if you pre
 
 Original code is MIT licensed and original text and templates use CC BY 4.0. Third-party material keeps its own license. See [LICENSE.md](LICENSE.md).
 
-## Install the agent skill
+## Learn with an assistant
 
-On Windows, from this repository folder run:
+Open this repository folder in Codex, Claude Code or Antigravity after setup. Try this first message:
 
-    powershell -ExecutionPolicy Bypass -File .\install.ps1
-
-The installer finds Python 3.10 or newer, or attempts a per-user Python 3.12 install through winget. It then runs the bundled skill installer and checks the spoken-duration example. The installer does not require administrator privileges when per-user Python installation is available. If Python was installed during this run and cannot be found, reopen PowerShell and retry.
-
-On macOS or Linux, run:
-
-    sh install.sh
-
-If Python is missing, the script tries Homebrew, apt-get, or dnf. Linux package installation may require sudo. It gives instructions if no supported manager or sufficient access is available.
-
-The skill installer registers bundled skills in this checkout's .agents/skills and .claude/skills folders with references to the originals in skills/. The installer runs offline when Python is already available. The bootstrap step needs internet when it installs Python. See [skill installation details](tools/install_skills.py) for conflict handling.
-
-## Your first project
-
-After installation, open **projeto-inicial/briefing.md** and fill in your goal and audience. Write the first version in **rascunho.md** and use **CONTINUAR.md** to record approvals and the next step for another agent. These files contain prompts in Portuguese and English. They are ignored by Git, and re-running the installer preserves existing work.
-
-## Handoff to video editing
-
-After approving a script and narration, fill in the [handoff template](models/continuity.md). For example, record the approved narration file, version and approver, then note that a second agent should edit picture to the existing audio and verify captions. Give the next agent the handoff and the authorized files. It can continue with the [video editing kit](https://github.com/kaeldias/kit-de-edicao), run its review tools, and record the result and next test in the handoff.
+> Use kit-writing-coach. Walk me through the first example one step at a time. Explain what each step changes and let me inspect the result. Save our progress in my project’s CONTINUAR.md so I can continue with another assistant.

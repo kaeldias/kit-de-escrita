@@ -1,8 +1,36 @@
 # Kit de Escrita
 
+[Baixar ZIP](https://github.com/kaeldias/kit-de-escrita/archive/refs/heads/main.zip) · [Testes de instalação](https://github.com/kaeldias/kit-de-escrita/actions/workflows/install.yml) · [Continuidade entre IAs](AGENTS.md)
+
+Primeira vez aqui? Extraia o ZIP, abra o terminal na pasta extraída e execute o instalador abaixo para seu sistema.
+
 [English](README.md)
 
 Um conjunto de modelos para planejar, escrever e revisar textos, roteiros e legendas. Funciona com qualquer editor; o uso de IA é opcional.
+
+## Instalar no Windows, macOS ou Linux
+
+No Windows, dentro desta pasta, execute:
+
+    powershell -ExecutionPolicy Bypass -File .\install.ps1
+
+O instalador procura Python 3.10 ou superior e, se necessário, tenta instalar Python 3.12 para o usuário com winget. Depois instala a skill incluída e confere o exemplo do estimador. A instalação para o usuário não exige administrador quando essa opção está disponível. Se o PowerShell ainda não encontrar o Python recém-instalado, abra uma nova janela e repita o comando.
+
+No macOS ou Linux, execute:
+
+    sh install.sh
+
+Quando falta Python, o script tenta instalar via Homebrew, apt-get ou dnf. No Linux, o gerenciador pode solicitar sudo. Se não houver gerenciador ou permissão, o script informa como prosseguir.
+
+O instalador registra as skills incluídas nas pastas .agents/skills e .claude/skills deste repositório, com referências aos originais em skills/. Se o Python já estiver disponível, a instalação funciona sem internet. A instalação do Python precisa de internet. Veja o tratamento de arquivos existentes no [instalador](tools/install_skills.py).
+
+## Seu primeiro projeto
+
+Após a instalação, abra **projeto-inicial/briefing.md** e preencha o objetivo e o público. Escreva a primeira versão em **rascunho.md** e registre aprovações e o próximo passo em **CONTINUAR.md** para a próxima IA. Os arquivos trazem instruções em português e inglês. A pasta é ignorada pelo Git, e executar o instalador novamente preserva o que você já escreveu.
+
+## Continuidade da escrita para a edição
+
+Depois de aprovar o roteiro e a narração, preencha o [modelo de continuidade](modelos/continuidade.md). Por exemplo, registre o arquivo da narração, a versão e quem aprovou. Anote que outra IA deve editar a imagem sobre o áudio existente e conferir as legendas. Entregue à próxima IA o registro e os arquivos autorizados. Ela poderá usar o [kit de edição](https://github.com/kaeldias/kit-de-edicao), executar a revisão e anotar o resultado e o próximo teste.
 
 ## Comece aqui
 
@@ -29,26 +57,8 @@ Este diretório é uma seleção preparada para publicação, sem projetos reais
 
 O [Obsidian](https://obsidian.md/) pode abrir a pasta como cofre de notas. Sua sintaxe especial é opcional. Para divulgação de um projeto, adapte o texto ao público com técnicas de copywriting, preservando a voz do autor e evitando promessas sem evidência.
 
-## Instalar a skill para agentes
+## Aprender com uma IA
 
-No Windows, dentro desta pasta, execute:
+Depois da instalação, abra a pasta do kit no Codex, Claude Code ou Antigravity e experimente este primeiro pedido:
 
-    powershell -ExecutionPolicy Bypass -File .\install.ps1
-
-O instalador procura Python 3.10 ou superior e, se necessário, tenta instalar Python 3.12 para o usuário com winget. Depois instala a skill incluída e confere o exemplo do estimador. A instalação para o usuário não exige administrador quando essa opção está disponível. Se o PowerShell ainda não encontrar o Python recém-instalado, abra uma nova janela e repita o comando.
-
-No macOS ou Linux, execute:
-
-    sh install.sh
-
-Quando falta Python, o script tenta instalar via Homebrew, apt-get ou dnf. No Linux, o gerenciador pode solicitar sudo. Se não houver gerenciador ou permissão, o script informa como prosseguir.
-
-O instalador registra as skills incluídas nas pastas .agents/skills e .claude/skills deste repositório, com referências aos originais em skills/. Se o Python já estiver disponível, a instalação funciona sem internet. A instalação do Python precisa de internet. Veja o tratamento de arquivos existentes no [instalador](tools/install_skills.py).
-
-## Seu primeiro projeto
-
-Após a instalação, abra **projeto-inicial/briefing.md** e preencha o objetivo e o público. Escreva a primeira versão em **rascunho.md** e registre aprovações e o próximo passo em **CONTINUAR.md** para a próxima IA. Os arquivos trazem instruções em português e inglês. A pasta é ignorada pelo Git, e executar o instalador novamente preserva o que você já escreveu.
-
-## Continuidade da escrita para a edição
-
-Depois de aprovar o roteiro e a narração, preencha o [modelo de continuidade](modelos/continuidade.md). Por exemplo, registre o arquivo da narração, a versão e quem aprovou. Anote que outra IA deve editar a imagem sobre o áudio existente e conferir as legendas. Entregue à próxima IA o registro e os arquivos autorizados. Ela poderá usar o [kit de edição](https://github.com/kaeldias/kit-de-edicao), executar a revisão e anotar o resultado e o próximo teste.
+> Use kit-writing-coach. Me acompanhe no primeiro exemplo, uma etapa por vez. Explique o que muda em cada etapa e me deixe conferir o resultado. Salve nosso progresso no CONTINUAR.md do meu projeto para eu continuar com outra IA.

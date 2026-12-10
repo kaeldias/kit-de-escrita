@@ -1,4 +1,4 @@
-"""Prepare a private starter project without replacing existing files.""
+# Prepare a private starter project without replacing existing files.
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
