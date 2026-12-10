@@ -4,6 +4,8 @@
 
 Primeira vez aqui? Extraia o ZIP, abra o terminal na pasta extraída e execute o instalador abaixo para seu sistema.
 
+**Prefere instalar pelo chat?** Extraia o ZIP, abra a pasta inteira no seu assistente e cole: “Leia o README.pt-BR.md desta pasta, execute o instalador adequado ao meu sistema e me guie no primeiro exercício.” Se o aplicativo pedir permissão para usar o terminal, confira o comando exibido.
+
 [English](README.md)
 
 Um conjunto de modelos para planejar, escrever e revisar textos, roteiros e legendas. Funciona com qualquer editor; o uso de IA é opcional.

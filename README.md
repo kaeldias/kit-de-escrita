@@ -4,6 +4,8 @@
 
 First time here? Extract the ZIP, open a terminal in the extracted folder, and run the installer below for your operating system.
 
+**Prefer to install from chat?** Extract the ZIP, open the entire folder in your assistant and paste: “Read this folder’s README.md, run the installer for my operating system, then guide me through my first exercise.” If the app asks for terminal access, review the command it displays.
+
 [Português brasileiro](README.pt-BR.md)
 
 Writing templates for audiovisual scripts, short-form captions, research, biblical context, and editorial review. Use them in any text editor, on your own or with an AI assistant.
