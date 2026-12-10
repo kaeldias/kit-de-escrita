@@ -1,6 +1,6 @@
 # Perfil de voz
 
-Textos de referência (cerca de 20, do próprio autor):
+Textos de referência (cerca de 20, do próprio autor). Semente: o guia de escrita do autor, quando existir.
 
 ## Marcas recorrentes
 
@@ -11,6 +11,18 @@ Textos de referência (cerca de 20, do próprio autor):
 - Tom:
 - Aberturas habituais:
 - Fechos habituais:
+
+## Exemplo preenchido (guia do autor)
+
+- Tom: direto, sincero, analítico e cético, com humor seco sutil quando cabe. Honestidade intelectual acima de preenchimento educado.
+- Frases: curtas, diretas, alta densidade de informação. Corte palavra redundante e frase decorativa.
+- Ritmo: vai direto ao ponto. Pode começar frase com "e" ou "mas".
+- Voz: ativa, salvo impossibilidade gramatical. Contrações naturais da língua.
+- A evitar: travessão e meia-risca; sintaxe contrastiva ("não X, mas Y"); paralelismo negativo; perguntas retóricas; atenuantes vazios ("talvez", "um pouco"); regra dos três; vocabulário clichê de IA (delve, intricate, tapestry, pivotal, underscore, testament, meticulous, vibrant, boasts, foster, enhance, showcasing, crucial, align with, highlighting e equivalentes em português).
+- Aberturas a evitar: "ótima pergunta", "ficarei feliz em ajudar", fórmulas de correspondência.
+- Fechos a evitar: resumo redundante ("em resumo", "em conclusão"), pergunta ou sugestão de ação futura não solicitada.
+- Verificação: afirmações não verificadas rotuladas [Inferência], [Especulação] ou [Não verificado].
+- Formatação: markdown mínimo, sem title case em cabeçalho, sem negrito decorativo em termo isolado, sem lista com item em negrito seguido de dois pontos, sem pular nível de cabeçalho, sem linha divisória decorativa antes de cabeçalho, sem ícones e emojis.
 
 ## Teste
 
