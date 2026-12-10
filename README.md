@@ -6,7 +6,7 @@
 
 > Tá vendo aquele cara quase levando uma bota na cara? É, esse sou eu. Meu nome é Desmond Doss.
 
-In English: “See that guy about to get a boot in the face? Yeah, that’s me. My name is Desmond Doss.” Sael Dias opens Part 1 with a dramatized line. “That guy” puts us in the barracks watching someone else. “That’s me” changes who is telling the story. His name comes last, once we want to know what happened to him. [Watch the opening cut](https://github.com/kaeldias/kit-de-edicao/blob/main/exemplos/soldado-desarmado/abertura.gif).
+In English: “See that guy about to get a boot in the face? Yeah, that’s me. My name is Desmond Doss.” Sael Dias opens Part 1 with a dramatized line. “That guy” puts us in the barracks watching someone else. “That’s me” changes who is telling the story. His name comes last, once we want to know what happened to him. [Watch the opening cut](https://github.com/kaeldias/kit-de-edicao/blob/main/exemplos/soldado-desarmado/abertura.gif). To write an opening like this one, start from the [audiovisual script](models/audiovisual-script.md) template.
 
 First time here? Extract the ZIP, open a terminal in the extracted folder, and run the installer below for your operating system.
 
@@ -61,7 +61,7 @@ Find every included template and skill by task in the [writing catalog](docs/cat
 3. Use the [review checklist](models/review.md). For biblical writing, use [biblical context](models/biblical-context.md).
 4. For a person or agent continuing the project, fill in the [handoff](models/continuity.md).
 
-For academic writing use the [academic template](models/academic.md), and for multi-slide posts the [carousel template](models/carousel.md). The [writing catalog](docs/catalog.en.md) lists every template by task.
+For academic writing use the [academic template](models/academic.md), and for multi-slide posts the [carousel template](models/carousel.md). The [writing catalog](docs/catalog.en.md) lists every template by task. For a strong opening use the [hooks](models/hooks.md) bank, for a consistent voice the [voice profile](models/voice.md), and for story shape the [story structure](models/structure.md) template.
 
 A [fictional example](examples/example.md) brings these templates together. The original [Portuguese templates](modelos/) and [example](exemplos/exemplo.md) are available.
 

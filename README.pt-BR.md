@@ -6,7 +6,7 @@
 
 > Tá vendo aquele cara quase levando uma bota na cara? É, esse sou eu. Meu nome é Desmond Doss.
 
-Sael Dias abre a Parte 1 com uma fala dramatizada. “Aquele cara” põe o público no alojamento, olhando de fora. “Esse sou eu” muda quem está contando a história. O nome vem por último, quando já queremos saber o que aconteceu com ele. [Veja como a abertura ficou na edição](https://github.com/kaeldias/kit-de-edicao/blob/main/exemplos/soldado-desarmado/abertura.gif).
+Sael Dias abre a Parte 1 com uma fala dramatizada. “Aquele cara” põe o público no alojamento, olhando de fora. “Esse sou eu” muda quem está contando a história. O nome vem por último, quando já queremos saber o que aconteceu com ele. [Veja como a abertura ficou na edição](https://github.com/kaeldias/kit-de-edicao/blob/main/exemplos/soldado-desarmado/abertura.gif). Para escrever uma abertura como esta, comece pelo modelo de [roteiro audiovisual](modelos/roteiro-audiovisual.md).
 
 Primeira vez aqui? Extraia o ZIP, abra o terminal na pasta extraída e execute o instalador abaixo para seu sistema.
 
@@ -61,7 +61,7 @@ Encontre modelos e skills por tarefa no [catálogo de escrita](docs/catalogo.pt-
 3. Revise com [o guia de edição](modelos/revisao.md). Em textos sobre a Bíblia, use também [leitura de contexto](modelos/contexto-biblico.md).
 4. Para outro agente continuar o trabalho, preencha [continuidade](modelos/continuidade.md).
 
-Para texto acadêmico use o [modelo acadêmico](modelos/academico.md), e para posts de vários slides o [modelo de carrossel](modelos/carrossel.md). O [catálogo de escrita](docs/catalogo.pt-BR.md) lista todos os modelos por tarefa.
+Para texto acadêmico use o [modelo acadêmico](modelos/academico.md), e para posts de vários slides o [modelo de carrossel](modelos/carrossel.md). O [catálogo de escrita](docs/catalogo.pt-BR.md) lista todos os modelos por tarefa. Para abrir com força, use o banco de [ganchos](modelos/ganchos.md); para manter a voz, o [perfil de voz](modelos/voz.md); e para dar forma à história, a [estrutura](modelos/estrutura.md).
 
 Veja um [exemplo fictício completo](exemplos/exemplo.md). Para estimar a duração de uma fala, com Python 3.10+ instalado (se ainda não tiver, instale-o primeiro), execute:
 

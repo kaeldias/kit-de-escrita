@@ -10,6 +10,10 @@
 | Preparar estudo bíblico | [Contexto bíblico](../modelos/contexto-biblico.md) | Separe texto, interpretação e aplicação |
 | Revisar a linguagem | [Revisão](../modelos/revisao.md) e [Humanizer](../skills/humanizer/SKILL.md) | Compare com amostra autorizada do autor |
 | Organizar notas vinculadas | [Skill Obsidian](../skills/obsidian-markdown/SKILL.md) | Obsidian é opcional |
+| Abrir um texto com força | [Ganchos](../modelos/ganchos.md) | Teste a abertura com a auditoria do modelo |
+| Manter a própria voz | [Voz](../modelos/voz.md) | Compare um parágrafo novo com o perfil |
+| Estruturar uma história | [Estrutura](../modelos/estrutura.md) | Confira tensão, virada e desfecho |
+| Quebrar um roteiro em cenas e planos | `python ferramentas/quebrar_roteiro.py roteiro.txt --saida quebra.json` | Ajuste os planos antes de gravar |
 | Passar o projeto para outra IA ou edição | [Continuidade](../modelos/continuidade.md) | Compartilhe os arquivos autorizados |
 
 Copie o modelo escolhido para sua pasta de projeto e preencha com suas informações. Os modelos funcionam em editores de texto e as skills podem ser lidas por assistentes com acesso a esta pasta. Para começar, use [o exemplo fictício](../exemplos/exemplo.md). Para aprender com IA, peça à skill [kit-writing-coach](../skills/kit-writing-coach/SKILL.md) para acompanhar seu projeto.
@@ -19,3 +23,9 @@ Para calcular o tempo de uma fala, execute no terminal:
     python ferramentas/estimar_duracao.py exemplos/fala.txt
 
 Saída esperada: `Palavras: 43` e `Duração estimada: 0 min 18 s`. O resultado é uma estimativa. Leia o texto em voz alta e cronometre as pausas.
+
+Para quebrar um roteiro em cenas, execute no terminal:
+
+    python ferramentas/quebrar_roteiro.py roteiro.txt --saida quebra.json
+
+Saída esperada: um JSON com cenas, personagens, falas e lista de planos. O roteiro precisa ter cenas começando com INT. ou EXT. e personagens em MAIÚSCULAS. Use `--formato md` para uma quebra legível em Markdown.
