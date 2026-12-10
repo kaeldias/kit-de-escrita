@@ -8,6 +8,8 @@ Primeira vez aqui? Extraia o ZIP, abra o terminal na pasta extraída e execute o
 
 Um conjunto de modelos para planejar, escrever e revisar textos, roteiros e legendas. Funciona com qualquer editor; o uso de IA é opcional.
 
+Os modelos Markdown abrem em qualquer editor de texto. O instalador e o estimador de duração funcionam no Windows, macOS e Linux com Python 3.10+ e dependem apenas da CPU.
+
 ## Instalar no Windows, macOS ou Linux
 
 No Windows, dentro desta pasta, execute:

@@ -8,6 +8,8 @@ First time here? Extract the ZIP, open a terminal in the extracted folder, and r
 
 Writing templates for audiovisual scripts, short-form captions, research, biblical context, and editorial review. Use them in any text editor, on your own or with an AI assistant.
 
+The Markdown templates open in any plain-text editor. The installer and speaking-time tool work on Windows, macOS and Linux with Python 3.10+ and use only the CPU.
+
 ## Install on Windows, macOS or Linux
 
 On Windows, from this repository folder run:
