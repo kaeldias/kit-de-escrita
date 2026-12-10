@@ -138,6 +138,8 @@ Execute:
 
 Quando falta Python, o script tenta instalar via Homebrew, apt-get ou dnf. No Linux, o gerenciador pode solicitar sudo. Se não houver gerenciador ou permissão, o script informa como prosseguir.
 
+O instalador também atende pelos nomes `instalar.ps1` e `instalar.sh`, os mesmos do kit de edição.
+
 ### O que o instalador faz
 
 O instalador registra as skills incluídas nas pastas .agents/skills, .claude/skills e .github/skills deste repositório, com referências aos originais em skills/. Também cria projeto-inicial com briefing, rascunho e nota de continuidade. Se o Python já estiver disponível, a instalação funciona sem internet. A instalação do Python precisa de internet. Veja o tratamento de arquivos existentes no [instalador](tools/install_skills.py). Os [testes de instalação](https://github.com/kaeldias/kit-de-escrita/actions/workflows/install.yml) mostram o resultado mais recente em cada sistema.
@@ -174,7 +176,7 @@ Se o problema continuar, [abra uma issue](https://github.com/kaeldias/kit-de-esc
 
 ## Contribuir
 
-Correções, relatos de problemas e sugestões de modelos são bem-vindos. Veja [como contribuir](CONTRIBUTING.md). As mudanças de cada versão ficam em [CHANGELOG.md](CHANGELOG.md). Se algo não funcionar, [abra uma issue](https://github.com/kaeldias/kit-de-escrita/issues/new/choose) com o sistema, o comando e a mensagem de erro.
+Correções, relatos de problemas e sugestões de modelos são bem-vindos. Veja [como contribuir](CONTRIBUTING.md). As mudanças de cada versão ficam em [CHANGELOG.md](CHANGELOG.md). Se algo não funcionar, [abra uma issue](https://github.com/kaeldias/kit-de-escrita/issues/new/choose) com o sistema, o comando e a mensagem de erro. Quem participa segue o [código de conduta](CODE_OF_CONDUCT.md).
 
 ## Privacidade, publicação e licença
 

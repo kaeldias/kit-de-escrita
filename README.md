@@ -138,6 +138,8 @@ Run:
 
 If Python is missing, the script tries Homebrew, apt-get, or dnf. Linux package installation may require sudo. It gives instructions if no supported manager or sufficient access is available.
 
+The installer also answers to `instalar.ps1` and `instalar.sh`, the names used by the video editing kit.
+
 ### What the installer does
 
 The skill installer registers bundled skills in this checkout's .agents/skills, .claude/skills and .github/skills folders with references to the originals in skills/. It also creates projeto-inicial with a brief, a draft and a handoff note. The installer runs offline when Python is already available. The bootstrap step needs internet when it installs Python. See [skill installation details](tools/install_skills.py) for conflict handling: the installer writes a small reference file for each bundled skill, and if a file with the same name already exists and was not created by the installer, it stops and preserves the user's file instead of overwriting it. The [installation checks](https://github.com/kaeldias/kit-de-escrita/actions/workflows/install.yml) show the latest run on each system.
@@ -174,7 +176,7 @@ If the problem persists, [open an issue](https://github.com/kaeldias/kit-de-escr
 
 ## Contributing
 
-Fixes, bug reports and template ideas are welcome. See [how to contribute](CONTRIBUTING.md). Changes in each version are listed in the [changelog](CHANGELOG.md). If something does not work, [open an issue](https://github.com/kaeldias/kit-de-escrita/issues/new/choose) with your system, the command and the error message.
+Fixes, bug reports and template ideas are welcome. See [how to contribute](CONTRIBUTING.md). Changes in each version are listed in the [changelog](CHANGELOG.md). If something does not work, [open an issue](https://github.com/kaeldias/kit-de-escrita/issues/new/choose) with your system, the command and the error message. Everyone taking part follows the [code of conduct](CODE_OF_CONDUCT.md).
 
 ## Privacy, publishing and license
 

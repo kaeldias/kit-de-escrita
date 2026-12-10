@@ -22,6 +22,13 @@ jobs:
       - name: Install on macOS and Linux
         if: runner.os != 'Windows'
         run: sh install.sh
+      - name: Run the installer under its alternate name on Windows
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: ./instalar.ps1
+      - name: Run the installer under its alternate name on macOS and Linux
+        if: runner.os != 'Windows'
+        run: sh instalar.sh
       - name: Check agent registrations
         shell: python
         run: |

@@ -8,6 +8,8 @@ Changes visible to people using the kit. The format follows [Keep a Changelog](h
 
 ### Adicionado / Added
 
+- Código de conduta (`CODE_OF_CONDUCT.md`), com denúncia pelo próprio GitHub, sem e-mail pessoal. / Code of conduct (`CODE_OF_CONDUCT.md`), with reports through GitHub itself and no personal email.
+- O instalador também roda como `instalar.ps1` e `instalar.sh`, os nomes do kit de edição. `install.ps1` e `install.sh` continuam valendo, e o CI testa os dois nomes. / The installer also runs as `instalar.ps1` and `instalar.sh`, the names used by the video editing kit. `install.ps1` and `install.sh` still work, and CI tests both names.
 - `tools/diagnostico.py` confere Python, skills, projeto inicial e a ferramenta de duração, diz como resolver o que falta e gera um resumo para issues. / `tools/diagnostico.py` checks Python, skills, the starter project and the duration tool, explains how to fix what is missing and prints a summary for issues.
 - Testes automáticos em `tests/` para estimar_duracao e quebrar_roteiro, rodados no CI. / Unit tests in `tests/` for estimar_duracao and quebrar_roteiro, run in CI.
 - Seção de problemas comuns nos READMEs. / Troubleshooting section in the READMEs.
