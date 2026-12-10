@@ -1,24 +1,56 @@
-# Kit de Escrita
+# Writing Kit
 
-Um conjunto de modelos para planejar, escrever e revisar textos, roteiros e legendas. Funciona com qualquer editor; o uso de IA é opcional.
+[Português brasileiro](README.pt-BR.md)
 
-## Comece aqui
+Writing templates for audiovisual scripts, short-form captions, research, biblical context, and editorial review. Use them in any text editor, on your own or with an AI assistant.
 
-1. Copie [o briefing](modelos/briefing.md) e defina objetivo, público e formato.
-2. Escolha [roteiro audiovisual](modelos/roteiro-audiovisual.md), [texto](modelos/texto.md) ou [legenda](modelos/legenda.md). Use [pesquisa](modelos/pesquisa.md) para registrar fontes.
-3. Revise com [o guia de edição](modelos/revisao.md). Em textos sobre a Bíblia, use também [leitura de contexto](modelos/contexto-biblico.md).
-4. Para outro agente continuar o trabalho, preencha [continuidade](modelos/continuidade.md).
+## Get started
 
-Veja um [exemplo fictício completo](exemplos/exemplo.md). Para estimar a duração de uma fala, instale Python 3 e execute:
+1. Copy the [brief](models/brief.md) to define the reader, goal, format, and sources.
+2. Choose an [audiovisual script](models/audiovisual-script.md), [article](models/text.md), or [social caption](models/caption.md). Record sources in [research](models/research.md).
+3. Use the [review checklist](models/review.md). For biblical writing, use [biblical context](models/biblical-context.md).
+4. For a person or agent continuing the project, fill in the [handoff](models/continuity.md).
 
-    python ferramentas/estimar_duracao.py exemplos/fala.txt
+A [fictional example](examples/example.md) brings these templates together. The original [Portuguese templates](modelos/) and [example](exemplos/exemplo.md) are available.
 
-A estimativa usa 140 palavras por minuto por padrão. Para ajustar a velocidade, acrescente, por exemplo, --palavras-por-minuto 120. A duração real depende das pausas e da interpretação.
+## Estimate spoken duration
 
-## Uso com agentes de IA
+With Python 3, run this command from the repository folder:
 
-Os modelos podem ser preenchidos por você ou por um agente. Compartilhe somente material autorizado. Apresente referências de estilo que possam ser usadas e verifique fatos, citações e resultado final. A skill opcional [humanizer](skills/humanizer/SKILL.md) ajuda a revisar padrões de escrita; ela contém instruções em inglês e mantém a licença e a atribuição de seu autor em [LICENSE](skills/humanizer/LICENSE).
+    python ferramentas/estimar_duracao.py examples/speech.txt
 
-## Privacidade e publicação
+The script accepts UTF-8 text and prints results in Portuguese. “Palavras” means word count and “Duração estimada” means estimated duration. It defaults to 140 words per minute. Set another speed with --palavras-por-minuto 120. Compare the estimate with a recording, including real pauses and delivery.
 
-Este diretório é uma seleção preparada para publicação, sem projetos reais, gravações ou credenciais. Antes de publicar, revise o conteúdo e o histórico que vier a criar. Os arquivos gerados por você continuam sob sua responsabilidade. Veja as licenças dos conteúdos próprios em [LICENSE.md](LICENSE.md). A skill de terceiros possui licença própria.
+## Working with AI and notes
+
+The included [Humanizer skill](skills/humanizer/SKILL.md) helps review generic phrasing while preserving meaning. It is credited to Siqi Chen and has its [own MIT license](skills/humanizer/LICENSE). Review facts, quotations, and the final text yourself.
+
+You can open this folder as an [Obsidian](https://obsidian.md/) vault if you prefer linked notes. Ordinary Markdown editors work too. For promotion, adapt the caption and briefing templates to the audience and make claims that evidence supports.
+
+## License
+
+Original code is MIT licensed and original text and templates use CC BY 4.0. Third-party material keeps its own license. See [LICENSE.md](LICENSE.md).
+
+## Install the agent skill
+
+On Windows, from this repository folder run:
+
+    powershell -ExecutionPolicy Bypass -File .\install.ps1
+
+The installer finds Python 3.10 or newer, or attempts a per-user Python 3.12 install through winget. It then runs the bundled skill installer and checks the spoken-duration example. The installer does not require administrator privileges when per-user Python installation is available. If Python was installed during this run and cannot be found, reopen PowerShell and retry.
+
+On macOS or Linux, run:
+
+    sh install.sh
+
+If Python is missing, the script tries Homebrew, apt-get, or dnf. Linux package installation may require sudo. It gives instructions if no supported manager or sufficient access is available.
+
+The skill installer registers bundled skills in this checkout's .agents/skills and .claude/skills folders with references to the originals in skills/. The installer runs offline when Python is already available. The bootstrap step needs internet when it installs Python. See [skill installation details](tools/install_skills.py) for conflict handling.
+
+## Your first project
+
+After installation, open **projeto-inicial/briefing.md** and fill in your goal and audience. Write the first version in **rascunho.md** and use **CONTINUAR.md** to record approvals and the next step for another agent. These files contain prompts in Portuguese and English. They are ignored by Git, and re-running the installer preserves existing work.
+
+## Handoff to video editing
+
+After approving a script and narration, fill in the [handoff template](models/continuity.md). For example, record the approved narration file, version and approver, then note that a second agent should edit picture to the existing audio and verify captions. Give the next agent the handoff and the authorized files. It can continue with the [video editing kit](https://github.com/kaeldias/kit-de-edicao), run its review tools, and record the result and next test in the handoff.

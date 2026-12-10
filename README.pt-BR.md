@@ -1,0 +1,54 @@
+# Kit de Escrita
+
+[English](README.md)
+
+Um conjunto de modelos para planejar, escrever e revisar textos, roteiros e legendas. Funciona com qualquer editor; o uso de IA é opcional.
+
+## Comece aqui
+
+1. Copie [o briefing](modelos/briefing.md) e defina objetivo, público e formato.
+2. Escolha [roteiro audiovisual](modelos/roteiro-audiovisual.md), [texto](modelos/texto.md) ou [legenda](modelos/legenda.md). Use [pesquisa](modelos/pesquisa.md) para registrar fontes.
+3. Revise com [o guia de edição](modelos/revisao.md). Em textos sobre a Bíblia, use também [leitura de contexto](modelos/contexto-biblico.md).
+4. Para outro agente continuar o trabalho, preencha [continuidade](modelos/continuidade.md).
+
+Veja um [exemplo fictício completo](exemplos/exemplo.md). Para estimar a duração de uma fala, instale Python 3 e execute:
+
+    python ferramentas/estimar_duracao.py exemplos/fala.txt
+
+A estimativa usa 140 palavras por minuto por padrão. Para ajustar a velocidade, acrescente, por exemplo, --palavras-por-minuto 120. A duração real depende das pausas e da interpretação.
+
+## Uso com agentes de IA
+
+Os modelos podem ser preenchidos por você ou por um agente. Compartilhe somente material autorizado. Apresente referências de estilo que possam ser usadas e verifique fatos, citações e resultado final. A skill opcional [humanizer](skills/humanizer/SKILL.md) ajuda a revisar padrões de escrita; ela contém instruções em inglês e mantém a licença e a atribuição de seu autor em [LICENSE](skills/humanizer/LICENSE).
+
+## Privacidade e publicação
+
+Este diretório é uma seleção preparada para publicação, sem projetos reais, gravações ou credenciais. Antes de publicar, revise o conteúdo e o histórico que vier a criar. Os arquivos gerados por você continuam sob sua responsabilidade. Veja as licenças dos conteúdos próprios em [LICENSE.md](LICENSE.md). A skill de terceiros possui licença própria.
+
+## Ferramentas opcionais
+
+O [Obsidian](https://obsidian.md/) pode abrir a pasta como cofre de notas. Sua sintaxe especial é opcional. Para divulgação de um projeto, adapte o texto ao público com técnicas de copywriting, preservando a voz do autor e evitando promessas sem evidência.
+
+## Instalar a skill para agentes
+
+No Windows, dentro desta pasta, execute:
+
+    powershell -ExecutionPolicy Bypass -File .\install.ps1
+
+O instalador procura Python 3.10 ou superior e, se necessário, tenta instalar Python 3.12 para o usuário com winget. Depois instala a skill incluída e confere o exemplo do estimador. A instalação para o usuário não exige administrador quando essa opção está disponível. Se o PowerShell ainda não encontrar o Python recém-instalado, abra uma nova janela e repita o comando.
+
+No macOS ou Linux, execute:
+
+    sh install.sh
+
+Quando falta Python, o script tenta instalar via Homebrew, apt-get ou dnf. No Linux, o gerenciador pode solicitar sudo. Se não houver gerenciador ou permissão, o script informa como prosseguir.
+
+O instalador registra as skills incluídas nas pastas .agents/skills e .claude/skills deste repositório, com referências aos originais em skills/. Se o Python já estiver disponível, a instalação funciona sem internet. A instalação do Python precisa de internet. Veja o tratamento de arquivos existentes no [instalador](tools/install_skills.py).
+
+## Seu primeiro projeto
+
+Após a instalação, abra **projeto-inicial/briefing.md** e preencha o objetivo e o público. Escreva a primeira versão em **rascunho.md** e registre aprovações e o próximo passo em **CONTINUAR.md** para a próxima IA. Os arquivos trazem instruções em português e inglês. A pasta é ignorada pelo Git, e executar o instalador novamente preserva o que você já escreveu.
+
+## Continuidade da escrita para a edição
+
+Depois de aprovar o roteiro e a narração, preencha o [modelo de continuidade](modelos/continuidade.md). Por exemplo, registre o arquivo da narração, a versão e quem aprovou. Anote que outra IA deve editar a imagem sobre o áudio existente e conferir as legendas. Entregue à próxima IA o registro e os arquivos autorizados. Ela poderá usar o [kit de edição](https://github.com/kaeldias/kit-de-edicao), executar a revisão e anotar o resultado e o próximo teste.
