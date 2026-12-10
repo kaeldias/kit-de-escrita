@@ -120,6 +120,12 @@ Run these commands from the repository folder with Python 3.10+. The scripts acc
 
 Expected output: three scenes, the NARRATION character and a suggested shot list for each scene. The script needs scenes starting with INT. or EXT. and characters in ALL CAPS. Without `--formato md` the output is JSON; add `--saida breakdown.json` to write it to a file. Adjust the shot list before shooting.
 
+### Review a text before publishing
+
+    python ferramentas/revisar_texto.py examples/speech.txt --idioma en
+
+Expected output: `Palavras: 45`, `Duração estimada: 0 min 19 s` and `Nenhum apontamento.` (no findings). The tool never changes the file. It points out, with line numbers, generic AI phrases, the "not only... but also" formula, em and en dashes, sentences over 30 words, and words of six letters or more repeated three times in one paragraph. Without `--idioma en` it checks Portuguese phrases. Change the limit with `--frase-max 25`, use `--json` for machine-readable output, and add `--estrito` to exit with an error when anything is found, which suits automated checks. The findings are suggestions; the writer decides.
+
 ## Installation
 
 ### Windows

@@ -9,6 +9,7 @@
 | Research and write academically | [Research](../models/research.md) and [academic writing](../models/academic.md) | Verify quotations in their sources |
 | Prepare a Bible study | [Biblical context](../models/biblical-context.md) | Separate text, interpretation and application |
 | Review language | [Review](../models/review.md) and [Humanizer](../skills/humanizer/SKILL.md) | Compare an authorized sample of the author's writing |
+| Find AI writing habits | `python ferramentas/revisar_texto.py text.txt --idioma en` | Decide case by case what to rewrite |
 | Organize linked notes | [Obsidian skill](../skills/obsidian-markdown/SKILL.md) | Obsidian is optional |
 | Open a text with force | [Hooks](../models/hooks.md) | Test the opening with the model's audit |
 | Keep your own voice | [Voice](../models/voice.md) | Compare a new paragraph with the profile |

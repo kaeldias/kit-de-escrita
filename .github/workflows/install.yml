@@ -81,6 +81,16 @@ jobs:
               assert len(data["cenas"]) == 3, (sample, data)
               assert character in out, (sample, out)
               print("ok", sample)
+      - name: Review the sample texts
+        shell: python
+        env:
+          PYTHONIOENCODING: utf-8
+        run: |
+          import subprocess, sys
+          for sample, language in [("exemplos/fala.txt", "pt"), ("examples/speech.txt", "en")]:
+              out = subprocess.run([sys.executable, "ferramentas/revisar_texto.py", sample, "--idioma", language, "--estrito"], capture_output=True, text=True, encoding="utf-8", check=True).stdout
+              assert "Nenhum apontamento." in out, (sample, out)
+              print("ok", sample)
       - name: Check that every template exists in both languages
         shell: python
         run: |

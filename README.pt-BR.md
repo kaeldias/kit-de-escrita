@@ -120,6 +120,12 @@ Saída esperada: `Palavras: 43` e `Duração estimada: 0 min 18 s`. A estimativa
 
 Saída esperada: três cenas, a personagem NARRAÇÃO e uma lista de planos sugeridos para cada cena. O roteiro precisa ter cenas começando com INT. ou EXT. e personagens em MAIÚSCULAS. Sem `--formato md`, a saída é um JSON; use `--saida quebra.json` para gravar em arquivo. Ajuste os planos antes de gravar.
 
+### Revisar um texto antes de publicar
+
+    python ferramentas/revisar_texto.py exemplos/fala.txt
+
+Saída esperada: `Palavras: 43`, `Duração estimada: 0 min 18 s` e `Nenhum apontamento.` A ferramenta não altera o arquivo. Ela aponta, com o número da linha, expressões genéricas de texto feito por IA, a fórmula "não apenas... mas também", travessões, frases acima de 30 palavras e palavras de seis letras ou mais repetidas três vezes no mesmo parágrafo. Ajuste o limite com `--frase-max 25`, confira um texto em inglês com `--idioma en` e use `--json` para outra ferramenta ler o resultado. Com `--estrito`, termina com erro quando há apontamentos, o que serve para verificações automáticas. Os apontamentos são sugestões; quem decide é quem escreve.
+
 ## Instalação
 
 ### Windows

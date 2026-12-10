@@ -22,6 +22,7 @@ def carregar(nome):
 
 estimar = carregar("estimar_duracao")
 quebrar = carregar("quebrar_roteiro")
+revisar = carregar("revisar_texto")
 
 ROTEIRO = """INT. CASA - DIA
 
@@ -91,6 +92,53 @@ class QuebrarRoteiro(unittest.TestCase):
                 capture_output=True)
             self.assertNotEqual(resultado.returncode, 0)
             self.assertEqual(saida.read_text(encoding="utf-8"), "meu arquivo")
+
+
+class RevisarTexto(unittest.TestCase):
+    def tipos(self, texto, **opcoes):
+        return [a["tipo"] for a in revisar.revisar(texto, **opcoes)]
+
+    def test_exemplos_sem_apontamentos(self):
+        for arquivo, idioma in [("exemplos/fala.txt", "pt"), ("examples/speech.txt", "en")]:
+            texto = (RAIZ / arquivo).read_text(encoding="utf-8-sig")
+            self.assertEqual(revisar.revisar(texto, idioma), [], arquivo)
+
+    def test_mesma_contagem_que_estimar_duracao(self):
+        texto = (RAIZ / "exemplos" / "fala.txt").read_text(encoding="utf-8-sig")
+        self.assertEqual(revisar.contar_palavras(texto), estimar.contar_palavras(texto))
+
+    def test_expressao_formula_e_travessao(self):
+        tipos = self.tipos("Vale ressaltar que o culto não apenas ensina, mas também acolhe — sempre.")
+        self.assertEqual(sorted(tipos), ["expressao", "formula", "travessao"])
+
+    def test_nao_apenas_solto_nao_e_apontado(self):
+        self.assertEqual(self.tipos("Não apenas hoje. Mas também amanhã, quem sabe."), [])
+
+    def test_frase_longa_respeita_o_limite(self):
+        frase = " ".join(["ele"] * 12) + "."
+        self.assertEqual(self.tipos(frase, frase_max=12), [])
+        self.assertIn("frase_longa", self.tipos(frase, frase_max=11))
+
+    def test_repeticao_no_mesmo_paragrafo(self):
+        texto = "A oração muda. A oração cura. A oração sustenta.\n\nOutra oração aqui."
+        achados = revisar.revisar(texto)
+        self.assertEqual([(a["tipo"], a["linha"]) for a in achados], [("repeticao", 1)])
+
+    def test_ignora_codigo_e_enderecos(self):
+        texto = "Veja `vale ressaltar` e [o guia](https://exemplo.com/tapeçaria-vibrante)."
+        self.assertEqual(self.tipos(texto), [])
+
+    def test_linha_do_apontamento(self):
+        achados = revisar.revisar("Primeira linha.\nSegunda — linha.")
+        self.assertEqual(achados[0]["linha"], 2)
+
+    def test_modo_estrito_sai_com_erro(self):
+        with tempfile.TemporaryDirectory() as pasta:
+            arquivo = Path(pasta, "texto.txt")
+            arquivo.write_text("Em suma, foi bom.", encoding="utf-8")
+            comando = [sys.executable, str(RAIZ / "ferramentas" / "revisar_texto.py"), str(arquivo)]
+            self.assertEqual(subprocess.run(comando, capture_output=True).returncode, 0)
+            self.assertEqual(subprocess.run(comando + ["--estrito"], capture_output=True).returncode, 1)
 
 
 if __name__ == "__main__":
