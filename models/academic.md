@@ -12,10 +12,10 @@
 3. Interpretation and its limits.
 4. Conclusion connected to the goal.
 
-## Review
+## Verification
 
 - Verify quotations, authors, page numbers and references against the sources consulted.
-- Distinguish participants' accounts, the author's interpretation and source claims.
+- Distinguish accounts/reports, the author's interpretation and source claims.
 - Preserve the author's voice and decisions.
 - Apply the institution's required style and check formatting, notes and tables in the final document.
 - Record changes and outstanding questions in [continuity](continuity.md).

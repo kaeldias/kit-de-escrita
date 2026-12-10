@@ -55,11 +55,13 @@ Encontre modelos e skills por tarefa no [catálogo de escrita](docs/catalogo.pt-
 3. Revise com [o guia de edição](modelos/revisao.md). Em textos sobre a Bíblia, use também [leitura de contexto](modelos/contexto-biblico.md).
 4. Para outro agente continuar o trabalho, preencha [continuidade](modelos/continuidade.md).
 
-Veja um [exemplo fictício completo](exemplos/exemplo.md). Para estimar a duração de uma fala, instale Python 3 e execute:
+Para texto acadêmico use o [modelo acadêmico](modelos/academico.md), e para posts de vários slides o [modelo de carrossel](modelos/carrossel.md). O [catálogo de escrita](docs/catalogo.pt-BR.md) lista todos os modelos por tarefa.
+
+Veja um [exemplo fictício completo](exemplos/exemplo.md). Para estimar a duração de uma fala, com Python 3.10+ instalado (se ainda não tiver, instale-o primeiro), execute:
 
     python ferramentas/estimar_duracao.py exemplos/fala.txt
 
-A estimativa usa 140 palavras por minuto por padrão. Para ajustar a velocidade, acrescente, por exemplo, --palavras-por-minuto 120. A duração real depende das pausas e da interpretação.
+Saída esperada: `Palavras: 43` e `Duração estimada: 0 min 18 s`. A estimativa usa 140 palavras por minuto por padrão. Para ajustar a velocidade, acrescente, por exemplo, --palavras-por-minuto 120. A duração real depende das pausas e da interpretação.
 
 ## Uso com agentes de IA
 

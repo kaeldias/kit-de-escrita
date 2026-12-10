@@ -13,8 +13,8 @@ Mensagem: uma pergunta cotidiana pode abrir uma conversa.
 | Tempo aproximado | Imagem e ação | Fala ou som |
 |---|---|---|
 | Início | Alguém prepara a mesa | Às vezes uma boa conversa começa com uma pergunta simples: como foi seu dia? |
-| Meio | Duas pessoas conversam | Hoje, vamos guardar alguns minutos para ouvir de verdade. Pode ser na mesa, no caminho para casa ou antes de dormir. |
-| Fim | Plano aberto do ambiente | O importante é deixar espaço para a resposta. |
+| Desenvolvimento | Duas pessoas conversam | Hoje, vamos guardar alguns minutos para ouvir de verdade. Pode ser na mesa, no caminho para casa ou antes de dormir. |
+| Encerramento | Plano aberto do ambiente | O importante é deixar espaço para a resposta. |
 
 A fala completa está em [fala.txt](fala.txt). Use a ferramenta do kit para estimar a duração; os tempos finais dependem da gravação.
 

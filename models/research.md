@@ -6,4 +6,4 @@ Question:
 |---|---|---|---|---|
 | | | | | pending / checked |
 
-Separate facts, interpretations, and hypotheses. Check primary sources directly where possible. Record open questions and use accurate citations.
+Separate facts, interpretations, and hypotheses. Check primary sources directly where possible. Do not invent quotations or references. Record open questions and use accurate citations.

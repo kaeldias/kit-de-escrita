@@ -18,4 +18,4 @@ To estimate a spoken duration, run:
 
     python ferramentas/estimar_duracao.py examples/speech.txt
 
-Read the text aloud and time the actual pauses as well.
+Expected output: `Palavras: 45` and `Duração estimada: 0 min 19 s`. Read the text aloud and time the actual pauses as well.

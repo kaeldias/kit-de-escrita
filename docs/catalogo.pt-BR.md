@@ -18,4 +18,4 @@ Para calcular o tempo de uma fala, execute no terminal:
 
     python ferramentas/estimar_duracao.py exemplos/fala.txt
 
-O resultado é uma estimativa. Leia o texto em voz alta e cronometre as pausas.
+Saída esperada: `Palavras: 43` e `Duração estimada: 0 min 18 s`. O resultado é uma estimativa. Leia o texto em voz alta e cronometre as pausas.

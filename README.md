@@ -26,7 +26,7 @@ On macOS or Linux, run:
 
 If Python is missing, the script tries Homebrew, apt-get, or dnf. Linux package installation may require sudo. It gives instructions if no supported manager or sufficient access is available.
 
-The skill installer registers bundled skills in this checkout's .agents/skills, .claude/skills and .github/skills folders with references to the originals in skills/. The installer runs offline when Python is already available. The bootstrap step needs internet when it installs Python. See [skill installation details](tools/install_skills.py) for conflict handling.
+The skill installer registers bundled skills in this checkout's .agents/skills, .claude/skills and .github/skills folders with references to the originals in skills/. The installer runs offline when Python is already available. The bootstrap step needs internet when it installs Python. See [skill installation details](tools/install_skills.py) for conflict handling: the installer writes a small reference file for each bundled skill, and if a file with the same name already exists and was not created by the installer, it stops and preserves the user's file instead of overwriting it.
 
 ## Use your AI assistant
 
@@ -55,6 +55,8 @@ Find every included template and skill by task in the [writing catalog](docs/cat
 3. Use the [review checklist](models/review.md). For biblical writing, use [biblical context](models/biblical-context.md).
 4. For a person or agent continuing the project, fill in the [handoff](models/continuity.md).
 
+For academic writing use the [academic template](models/academic.md), and for multi-slide posts the [carousel template](models/carousel.md). The [writing catalog](docs/catalog.en.md) lists every template by task.
+
 A [fictional example](examples/example.md) brings these templates together. The original [Portuguese templates](modelos/) and [example](exemplos/exemplo.md) are available.
 
 ## Estimate spoken duration
@@ -63,7 +65,11 @@ With Python 3, run this command from the repository folder:
 
     python ferramentas/estimar_duracao.py examples/speech.txt
 
-The script accepts UTF-8 text and prints results in Portuguese. “Palavras” means word count and “Duração estimada” means estimated duration. It defaults to 140 words per minute. Set another speed with --palavras-por-minuto 120. Compare the estimate with a recording, including real pauses and delivery.
+The script accepts UTF-8 text and prints results in Portuguese. “Palavras” means word count and “Duração estimada” means estimated duration. It defaults to 140 words per minute. Set another speed with --palavras-por-minuto 120. Expected output for the example: `Palavras: 45` and `Duração estimada: 0 min 19 s` (0 min 22 s at 120 words per minute). Compare the estimate with a recording, including real pauses and delivery.
+
+## Privacy and publishing
+
+This folder is a selection prepared for publication, without real projects, recordings or credentials. Before publishing, review the content and any history you create. Files you generate remain your responsibility. See the licenses for your own content in [LICENSE.md](LICENSE.md). Third-party skills keep their own licenses.
 
 ## Working with AI and notes
 

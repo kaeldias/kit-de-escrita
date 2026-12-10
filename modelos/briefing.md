@@ -6,5 +6,5 @@
 - Qual é a mensagem central, em uma frase?
 - Quais fatos precisam de fonte ou confirmação?
 - Tom desejado e exemplos autorizados da voz do autor:
-- Limites, data e materiais disponíveis:
+- Limites, prazo e materiais disponíveis:
 - Como saberemos que o resultado está pronto?
