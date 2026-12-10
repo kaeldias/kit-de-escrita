@@ -34,6 +34,8 @@ jobs:
                   assert Path("skills", name, "SKILL.md").is_file()
       - name: Show the help of every tool
         shell: python
+        env:
+          PYTHONIOENCODING: utf-8
         run: |
           import subprocess, sys
           from pathlib import Path
@@ -47,6 +49,8 @@ jobs:
               print("ok", script)
       - name: Check the duration examples
         shell: python
+        env:
+          PYTHONIOENCODING: utf-8
         run: |
           import subprocess, sys
           expected = {
@@ -60,6 +64,8 @@ jobs:
               print("ok", sample)
       - name: Break the sample scripts into scenes
         shell: python
+        env:
+          PYTHONIOENCODING: utf-8
         run: |
           import json, subprocess, sys
           for sample, character in [("exemplos/roteiro.txt", "NARRAÇÃO"), ("examples/script.txt", "NARRATION")]:
