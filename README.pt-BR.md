@@ -2,6 +2,12 @@
 
 [Baixar ZIP](https://github.com/kaeldias/kit-de-escrita/archive/refs/heads/main.zip) · [Testes de instalação](https://github.com/kaeldias/kit-de-escrita/actions/workflows/install.yml) · [Continuidade entre IAs](AGENTS.md)
 
+## Um roteiro do Sael · O Soldado Desarmado
+
+> Tá vendo aquele cara quase levando uma bota na cara? É, esse sou eu. Meu nome é Desmond Doss.
+
+Sael Dias abre a Parte 1 com uma fala dramatizada. “Aquele cara” põe o público no alojamento, olhando de fora. “Esse sou eu” muda quem está contando a história. O nome vem por último, quando já queremos saber o que aconteceu com ele. [Veja como a abertura ficou na edição](https://github.com/kaeldias/kit-de-edicao/blob/main/exemplos/soldado-desarmado/abertura.gif).
+
 Primeira vez aqui? Extraia o ZIP, abra o terminal na pasta extraída e execute o instalador abaixo para seu sistema.
 
 **Prefere instalar pelo chat?** Extraia o ZIP, abra a pasta inteira no seu assistente e cole: “Leia o README.pt-BR.md desta pasta, execute o instalador adequado ao meu sistema e me guie no primeiro exercício.” Se o aplicativo pedir permissão para usar o terminal, confira o comando exibido.
