@@ -9,6 +9,7 @@
 | Pesquisar e escrever academicamente | [Pesquisa](../modelos/pesquisa.md) e [texto acadêmico](../modelos/academico.md) | Confira citações nas fontes |
 | Preparar estudo bíblico | [Contexto bíblico](../modelos/contexto-biblico.md) | Separe texto, interpretação e aplicação |
 | Revisar a linguagem | [Revisão](../modelos/revisao.md) e [Humanizer](../skills/humanizer/SKILL.md) | Compare com amostra autorizada do autor |
+| Achar vícios de texto feito por IA | `python ferramentas/revisar_texto.py texto.txt` | Decida caso a caso o que reescrever |
 | Organizar notas vinculadas | [Skill Obsidian](../skills/obsidian-markdown/SKILL.md) | Obsidian é opcional |
 | Abrir um texto com força | [Ganchos](../modelos/ganchos.md) | Teste a abertura com a auditoria do modelo |
 | Manter a própria voz | [Voz](../modelos/voz.md) | Compare um parágrafo novo com o perfil |

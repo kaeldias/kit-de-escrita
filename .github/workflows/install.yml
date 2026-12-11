@@ -1,7 +1,16 @@
 name: Install and try the kit
-on: [push, pull_request, workflow_dispatch]
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
 permissions:
   contents: read
+# One run per branch or pull request: a newer push cancels the older run,
+# so macOS runners are not requested twice for the same change.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 jobs:
   install:
     strategy:
@@ -22,6 +31,13 @@ jobs:
       - name: Install on macOS and Linux
         if: runner.os != 'Windows'
         run: sh install.sh
+      - name: Run the installer under its alternate name on Windows
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: ./instalar.ps1
+      - name: Run the installer under its alternate name on macOS and Linux
+        if: runner.os != 'Windows'
+        run: sh instalar.sh
       - name: Check agent registrations
         shell: python
         run: |
@@ -32,3 +48,72 @@ jobs:
                   entry = Path(folder, "skills", name, "SKILL.md")
                   assert entry.is_file(), entry
                   assert Path("skills", name, "SKILL.md").is_file()
+      - name: Show the help of every tool
+        shell: python
+        env:
+          PYTHONIOENCODING: utf-8
+        run: |
+          import subprocess, sys
+          from pathlib import Path
+          skip = {"install_skills.py"}
+          for script in sorted([*Path("ferramentas").glob("*.py"), *Path("tools").glob("*.py")]):
+              if script.name in skip:
+                  continue
+              result = subprocess.run([sys.executable, str(script), "--help"], capture_output=True, text=True, encoding="utf-8")
+              assert result.returncode == 0, (script, result.stderr)
+              assert "usage" in result.stdout, (script, result.stdout)
+              print("ok", script)
+      - name: Check the duration examples
+        shell: python
+        env:
+          PYTHONIOENCODING: utf-8
+        run: |
+          import subprocess, sys
+          expected = {
+              "exemplos/fala.txt": ["Palavras: 43", "0 min 18 s"],
+              "examples/speech.txt": ["Palavras: 45", "0 min 19 s"],
+          }
+          for sample, lines in expected.items():
+              out = subprocess.run([sys.executable, "ferramentas/estimar_duracao.py", sample], capture_output=True, text=True, encoding="utf-8", check=True).stdout
+              for line in lines:
+                  assert line in out, (sample, line, out)
+              print("ok", sample)
+      - name: Break the sample scripts into scenes
+        shell: python
+        env:
+          PYTHONIOENCODING: utf-8
+        run: |
+          import json, subprocess, sys
+          for sample, character in [("exemplos/roteiro.txt", "NARRAÇÃO"), ("examples/script.txt", "NARRATION")]:
+              out = subprocess.run([sys.executable, "ferramentas/quebrar_roteiro.py", sample], capture_output=True, text=True, encoding="utf-8", check=True).stdout
+              data = json.loads(out)
+              assert len(data["cenas"]) == 3, (sample, data)
+              assert character in out, (sample, out)
+              print("ok", sample)
+      - name: Review the sample texts
+        shell: python
+        env:
+          PYTHONIOENCODING: utf-8
+        run: |
+          import subprocess, sys
+          for sample, language in [("exemplos/fala.txt", "pt"), ("examples/speech.txt", "en")]:
+              out = subprocess.run([sys.executable, "ferramentas/revisar_texto.py", sample, "--idioma", language, "--estrito"], capture_output=True, text=True, encoding="utf-8", check=True).stdout
+              assert "Nenhum apontamento." in out, (sample, out)
+              print("ok", sample)
+      - name: Check that every template exists in both languages
+        shell: python
+        run: |
+          from pathlib import Path
+          pt = sorted(Path("modelos").glob("*.md"))
+          en = sorted(Path("models").glob("*.md"))
+          assert len(pt) == len(en), (pt, en)
+          for folder in ["modelos", "models"]:
+              for template in Path(folder).glob("*.md"):
+                  assert template.read_text(encoding="utf-8").strip(), template
+          print(len(pt), "templates in each language")
+      - name: Check links in Markdown files
+        run: python tools/check_links.py
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Run the readiness check
+        run: python tools/diagnostico.py
