@@ -29,3 +29,13 @@ Para quebrar um roteiro em cenas, execute no terminal:
     python ferramentas/quebrar_roteiro.py roteiro.txt --saida quebra.json
 
 Saída esperada: um JSON com cenas, personagens, falas e lista de planos. O roteiro precisa ter cenas começando com INT. ou EXT. e personagens em MAIÚSCULAS. Use `--formato md` para uma quebra legível em Markdown.
+
+## Fidelidade da revisão
+
+Separe um trecho autoral do mesmo gênero. Observe como a pessoa abre, faz pausas e encerra. Use esses sinais para revisar a fala, preservando citações e distinguindo relato de interpretação. Leia em voz alta e confira o texto final contra uma cópia do original.
+
+    python tools/check_revision.py original.txt revisao.txt --json
+
+Experimente trocar “Vieram 12 pessoas” por “Vieram 20 pessoas” e João 3.16 por João 3:17. A ferramenta aponta as perdas e os acréscimos. João 3.16 e João 3:16 são equivalentes. O relatório pode conter trechos privados. Guarde-o no projeto.
+
+O código de saída é 0 quando as contagens coincidem, 1 quando divergem e 2 quando há erro de entrada. Use texto simples em UTF-8. A comparação por frequência pode ignorar palavras por extenso, abreviações, citações em várias linhas e mudanças de ordem ou sentido. Confira a passagem e a fonte. Antes da montagem, envie o roteiro aprovado e a lista de cenas ao [kit de edição](https://github.com/kaeldias/kit-de-edicao).

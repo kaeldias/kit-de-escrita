@@ -92,3 +92,7 @@ Original code is MIT licensed and original text and templates use CC BY 4.0. Thi
 Open this repository folder in Codex, Claude Code or Antigravity after setup. Try this first message:
 
 > Use kit-writing-coach. Walk me through the first example one step at a time. Explain what each step changes and let me inspect the result. Save our progress in my project’s CONTINUAR.md so I can continue with another assistant.
+
+## Check a revision
+
+Run `python tools/check_revision.py original.txt revision.txt` on two UTF-8 text files. This offline check flags changes to numbers, Portuguese Bible references and quoted passages. [Example and limitations](docs/catalog.en.md#revision-check).

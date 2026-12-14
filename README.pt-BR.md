@@ -86,3 +86,7 @@ O [Obsidian](https://obsidian.md/) pode abrir a pasta como cofre de notas. Sua s
 Depois da instalação, abra a pasta do kit no Codex, Claude Code ou Antigravity e experimente este primeiro pedido:
 
 > Use kit-writing-coach. Me acompanhe no primeiro exemplo, uma etapa por vez. Explique o que muda em cada etapa e me deixe conferir o resultado. Salve nosso progresso no CONTINUAR.md do meu projeto para eu continuar com outra IA.
+
+## Confira o que mudou na revisão
+
+Compare duas cópias em texto UTF-8 com `python tools/check_revision.py original.txt revisao.txt`. A ferramenta sinaliza mudanças em números, referências bíblicas e citações entre aspas. Roda localmente e preserva os arquivos. [Exemplo e limites da conferência](docs/catalogo.pt-BR.md#fidelidade-da-revisão).
