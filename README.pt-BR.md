@@ -90,3 +90,14 @@ Depois da instalação, abra a pasta do kit no Codex, Claude Code ou Antigravity
 ## Confira o que mudou na revisão
 
 Compare duas cópias em texto UTF-8 com `python tools/check_revision.py original.txt revisao.txt`. A ferramenta sinaliza mudanças em números, referências bíblicas e citações entre aspas. Roda localmente e preserva os arquivos. [Exemplo e limites da conferência](docs/catalogo.pt-BR.md#fidelidade-da-revisão).
+
+## Pesquisa de fontes e mídia
+
+Use Python 3.10+ na raiz do kit. A consulta retorna até cinco registros e tenta outra fonte em caso de erro ou falta de resultados. [Exemplos, licenças e uso sem internet](docs/sources.md).
+
+~~~sh
+python -X utf8 tools/kit_sources.py livro "Dom Casmurro"
+python -X utf8 tools/kit_sources.py livro "Dom Casmurro" --offline
+~~~
+
+[Pratique três aberturas para a mesma história](docs/openings.md) e leve a versão escolhida para a edição.
