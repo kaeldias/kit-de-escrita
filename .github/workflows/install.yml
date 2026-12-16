@@ -55,7 +55,8 @@ jobs:
         run: |
           import subprocess, sys
           from pathlib import Path
-          skip = {"install_skills.py"}
+          # kit_media.py is a module without a command line.
+          skip = {"install_skills.py", "kit_media.py"}
           for script in sorted([*Path("ferramentas").glob("*.py"), *Path("tools").glob("*.py")]):
               if script.name in skip:
                   continue

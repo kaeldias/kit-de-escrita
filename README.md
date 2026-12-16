@@ -19,6 +19,8 @@ The Markdown templates open in any plain-text editor. The installer and tools wo
 - [Use your AI assistant](#use-your-ai-assistant)
 - [Templates](#templates)
 - [Tools](#tools)
+- [Check a revision](#check-a-revision)
+- [Research and media search](#research-and-media-search)
 - [Installation](#installation)
 - [Your first project](#your-first-project)
 - [Handoff to video editing](#handoff-to-video-editing)
@@ -125,6 +127,16 @@ Expected output: three scenes, the NARRATION character and a suggested shot list
     python ferramentas/revisar_texto.py examples/speech.txt --idioma en
 
 Expected output: `Palavras: 45`, `Duração estimada: 0 min 19 s` and `Nenhum apontamento.` (no findings). The tool never changes the file. It points out, with line numbers, generic AI phrases, the "not only... but also" formula, em and en dashes, sentences over 30 words, and words of six letters or more repeated three times in one paragraph. Without `--idioma en` it checks Portuguese phrases. Change the limit with `--frase-max 25`, use `--json` for machine-readable output, and add `--estrito` to exit with an error when anything is found, which suits automated checks. The findings are suggestions; the writer decides.
+
+## Check a revision
+
+Run `python tools/check_revision.py original.txt revision.txt` on two UTF-8 text files. This offline check flags changes to numbers, Portuguese Bible references and quoted passages. [Example and limitations](docs/catalog.en.md#revision-check).
+
+## Research and media search
+
+Run from the kit root with Python 3.10+. [Search examples, licensing and offline use](docs/sources.md).
+
+Try `python -X utf8 tools/kit_sources.py livro "Dom Casmurro"`. Repeat with `--offline` to check the cache. [Write three openings for one story](docs/openings.md).
 
 ## Installation
 

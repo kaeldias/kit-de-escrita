@@ -27,6 +27,20 @@ Changes visible to people using the kit. The format follows [Keep a Changelog](h
 - A lista de planos de `quebrar_roteiro.py` marca com reticências a ação resumida em seis palavras. / The shot list from `quebrar_roteiro.py` marks actions shortened to six words with an ellipsis.
 - `tools/start_project.py --help` mostra a ajuda em vez de criar a pasta `projeto-inicial`. / `tools/start_project.py --help` shows help instead of creating the `projeto-inicial` folder.
 
+## 2026-12-16
+
+### Acrescentado / Added
+
+- Pesquisa de fontes públicas e mídia com licença (`tools/kit_sources.py`, `tools/kit_media.py`), com cache para uso sem internet e guia em `docs/sources.md`.
+- Exercício de três aberturas para a mesma história (`docs/openings.md`).
+
+## 2026-12-14
+
+### Acrescentado / Added
+
+- `tools/check_revision.py` compara duas versões e aponta mudanças em números, referências bíblicas em português e citações entre aspas.
+- Testes de regressão sem internet rodados no CI.
+
 ## 2026-12-10
 
 - Modelo de voz com exemplo preenchido a partir do guia de escrita do autor. / Voice template with a filled-in example based on the author's writing guide.

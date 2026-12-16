@@ -19,6 +19,8 @@ Os modelos Markdown abrem em qualquer editor de texto. O instalador e as ferrame
 - [Use seu assistente de IA](#use-seu-assistente-de-ia)
 - [Modelos](#modelos)
 - [Ferramentas](#ferramentas)
+- [Confira o que mudou na revisão](#confira-o-que-mudou-na-revisão)
+- [Pesquisa de fontes e mídia](#pesquisa-de-fontes-e-mídia)
 - [Instalação](#instalação)
 - [Seu primeiro projeto](#seu-primeiro-projeto)
 - [Continuidade da escrita para a edição](#continuidade-da-escrita-para-a-edição)
@@ -125,6 +127,21 @@ Saída esperada: três cenas, a personagem NARRAÇÃO e uma lista de planos suge
     python ferramentas/revisar_texto.py exemplos/fala.txt
 
 Saída esperada: `Palavras: 43`, `Duração estimada: 0 min 18 s` e `Nenhum apontamento.` A ferramenta não altera o arquivo. Ela aponta, com o número da linha, expressões genéricas de texto feito por IA, a fórmula "não apenas... mas também", travessões, frases acima de 30 palavras e palavras de seis letras ou mais repetidas três vezes no mesmo parágrafo. Ajuste o limite com `--frase-max 25`, confira um texto em inglês com `--idioma en` e use `--json` para outra ferramenta ler o resultado. Com `--estrito`, termina com erro quando há apontamentos, o que serve para verificações automáticas. Os apontamentos são sugestões; quem decide é quem escreve.
+
+## Confira o que mudou na revisão
+
+Compare duas cópias em texto UTF-8 com `python tools/check_revision.py original.txt revisao.txt`. A ferramenta sinaliza mudanças em números, referências bíblicas e citações entre aspas. Roda localmente e preserva os arquivos. [Exemplo e limites da conferência](docs/catalogo.pt-BR.md#fidelidade-da-revisão).
+
+## Pesquisa de fontes e mídia
+
+Use Python 3.10+ na raiz do kit. A consulta retorna até cinco registros e tenta outra fonte em caso de erro ou falta de resultados. [Exemplos, licenças e uso sem internet](docs/sources.md).
+
+~~~sh
+python -X utf8 tools/kit_sources.py livro "Dom Casmurro"
+python -X utf8 tools/kit_sources.py livro "Dom Casmurro" --offline
+~~~
+
+[Pratique três aberturas para a mesma história](docs/openings.md) e leve a versão escolhida para a edição.
 
 ## Instalação
 
