@@ -1,0 +1,40 @@
+name: Problema / Bug report
+description: Algo não funcionou como o guia descreve / Something did not work as the guide describes
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Não cole textos pessoais, dados de outras pessoas, senhas ou tokens. Descreva o arquivo em vez de enviá-lo.
+        Do not paste personal texts, other people's data, passwords or tokens. Describe the file instead of uploading it.
+  - type: dropdown
+    id: sistema
+    attributes:
+      label: Sistema / Operating system
+      options: [Windows, macOS, Linux]
+    validations:
+      required: true
+  - type: textarea
+    id: comando
+    attributes:
+      label: Comando ou modelo que você usou / Command or template you used
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: erro
+    attributes:
+      label: O que aconteceu / What happened
+      description: Cole a mensagem de erro completa / Paste the full error message
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que você esperava / What you expected
+  - type: textarea
+    id: diagnostico
+    attributes:
+      label: Resultado do diagnóstico / Readiness check output
+      description: Cole o que `python tools/diagnostico.py` mostrou / Paste what `python tools/diagnostico.py` printed
+      render: text

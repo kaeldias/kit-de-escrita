@@ -97,8 +97,9 @@ def montar_planos(cena):
     if cena["local"]:
         planos.append(f"Plano geral — {cena['local']}")
     for item in cena["acao"]:
-        palavras = " ".join(item.split()[:6])
-        planos.append(f"Plano de ação — {palavras}")
+        palavras = item.split()
+        resumo = " ".join(palavras[:6]) + ("…" if len(palavras) > 6 else "")
+        planos.append(f"Plano de ação — {resumo}")
     for fala in cena["falas"]:
         planos.append(f"Plano médio — {fala['personagem']}")
     return planos

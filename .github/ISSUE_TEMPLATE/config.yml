@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Catálogo por tarefa / Catalog by task
+    url: https://github.com/kaeldias/kit-de-escrita/blob/main/docs/catalogo.pt-BR.md
+    about: Confira o catálogo antes de abrir uma issue / Check the catalog before opening an issue

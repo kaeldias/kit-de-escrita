@@ -1,4 +1,5 @@
 # Prepare a private starter project without replacing existing files.
+import argparse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -8,6 +9,11 @@ FILES = {
     "rascunho.md": "# Rascunho / Draft\n\nEscreva sua primeira ideia aqui. / Write your first idea here.\n",
     "CONTINUAR.md": (ROOT / "modelos" / "continuidade.md").read_text(encoding="utf-8") + "\n---\n\n" + (ROOT / "models" / "continuity.md").read_text(encoding="utf-8"),
 }
+
+argparse.ArgumentParser(
+    description="Cria projeto-inicial com briefing, rascunho e CONTINUAR.md, sem substituir arquivos existentes. "
+    "Creates projeto-inicial with a brief, a draft and CONTINUAR.md without replacing existing files."
+).parse_args()
 
 DESTINATION.mkdir(exist_ok=True)
 for name, content in FILES.items():
