@@ -102,3 +102,5 @@ Run `python tools/check_revision.py original.txt revision.txt` on two UTF-8 text
 Run from the kit root with Python 3.10+. [Search examples, licensing and offline use](docs/sources.md).
 
 Try `python -X utf8 tools/kit_sources.py livro "Dom Casmurro"`. Repeat with `--offline` to check the cache. [Write three openings for one story](docs/openings.md).
+
+- [Local comparison and optional TokenEconomizer](docs/local-comparison.md)

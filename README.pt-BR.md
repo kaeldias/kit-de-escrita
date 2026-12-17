@@ -101,3 +101,5 @@ python -X utf8 tools/kit_sources.py livro "Dom Casmurro" --offline
 ~~~
 
 [Pratique três aberturas para a mesma história](docs/openings.md) e leve a versão escolhida para a edição.
+
+- [Comparação local e TokenEconomizer opcional](docs/local-comparison.md)
